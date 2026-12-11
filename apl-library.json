@@ -1,0 +1,20 @@
+{
+  "name": "amqtt",
+  "package": "amqtt",
+  "version": "1.0.0",
+  "title": "مكتبة amqtt للغة APL",
+  "description": "مكتبة amqtt للغة APL. كلمات عربية للغة APL تلف حزمة amqtt.",
+  "entry": "amqtt_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "amqtt"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "amqtt"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-amqtt"
+}
